@@ -2,6 +2,7 @@
 # # Bonus A - Data + Locals
 # ############################################
 
+# test remove me later!!!!!
 # # Explanation: satellite wants to know “who am I in this galaxy?” so ARNs can be scoped properly.
 data "aws_caller_identity" "satellite_self01" {}
 
